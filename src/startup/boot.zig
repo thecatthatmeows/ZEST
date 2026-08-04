@@ -25,4 +25,5 @@ export fn _start() noreturn {
     setup_stack();
     clear_bss();
     @import("../root.zig").main();
+    unreachable;
 }
